@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .welcome {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .indexheadimage {
+        border-bottom: 5px solid goldenrod;
+        width: 100%;
+
+    }
+
+    .indexcard:hover {
+        transform: scale(1.02);
+        cursor: pointer;
+    }
+
+    .indexcard {
+        background-color: rgb(2, 2, 56);
+        width: 90%;
+        max-width: 600px;
+        height: auto;
+        min-height: 150px;
+        border-left: 5px solid blue;
+        transition: transform 0.3s ease;
+        margin: 15px auto;
+        border-radius: 8px;
+
+    }
+
+    .indexinside {
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 16px;
+        margin: 15px;
+        color: white;
+    }
+
+    .indexhead {
+        font-size: 25px;
+        margin: 20px;
+        color: whitesmoke;
+    }
+
+    .indextwo {
+        display: flex;
+        background-color: rgb(172, 121, 45);
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .indexthree {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .indexorder {
+        background-color: rgb(2, 2, 56);
+        width: 90%;
+        max-width: 300px;
+        height: 100px;
+        border-radius: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto;
+    }
+
+    .indexorder:hover {
+        background-color: white;
+    }
+
+    .indexorder a {
+        text-decoration: none;
+        font-size: 25px;
+        color: white;
+    }
+
+    .indexorder a:hover {
+        color: black;
+    }
+
+    .indexabt {
+        font-size: 25px;
+        margin: 35px;
+        border-bottom: 5px solid goldenrod;
+    }
+
+    .indexmarquee {
+        background-color: rgb(245, 231, 209);
+    }
+
+    @media (max-width: 768px) {
+        .indexabt {
+            font-size: 18px;
+            margin: 15px;
+        }
+
+        .indexinside {
+            font-size: 15px;
+            flex-direction: column;
+        }
+
+        .indexorder a {
+            font-size: 20px;
+        }
+    }
+</style>
+
+<body>
+    <header>
+        <img src="images/a6head.png" class="indexheadimage">
+    </header>
+    <main>
+        <section>
+            <h1 class="welcome">W E L C O M E</h1>
+            <p>
+            <h3> Welcome to <b>H A G E S T &ensp; J E W E L R Y &ensp;LTD</b>, your one-stop
+                destination for
+                stylish Jewelries!</h3>
+            </p>
+        </section>
+        <section class="indextwo">
+            <div class="indexcard">
+                <header class="indexhead">
+                    <b>New Arrivals:</b>
+                </header>
+                <p class="indexinside">
+                    Check out our freshest styles for the season!
+                    New drops every week! Stay ahead of the fashion curve.
+                    Discover the latest trends and must-haves
+                </p>
+            </div>
+            <div class="indexcard">
+                <header class="indexhead">
+                    <b>Best Sellers:</b>
+                </header>
+                <p class="indexinside">
+                    Our customers' favorites! Shop our best-selling styles.
+                    Top picks from our collection. Don't miss out!
+                    What everyone's talking about. Get the look!
+                </p>
+            </div>
+            <div class="indexcard">
+                <header class="indexhead">
+                    <b>Seasonal Trends:</b>
+                </header>
+                <p class="indexinside">
+                    Get ready for summer with our latest collection!
+                    Cozy up with our winter essentials.
+                    Spring into style with our freshest picks.
+                </p>
+            </div>
+        </section>
+        <br><br>
+        <section class="indexthree" id="indexthree">
+            <button class="indexorder"><a href="products.html">VIEW PRODUCTS</a> </button>
+        </section>
+        <section class="indexabout">
+            <p class="indexabt"> ABOUT</p>
+            <p>
+                Welcome to <b>Hagest Jewelry Ltd</b>
+                At <b>Hagest Jewelry Ltd</b>, we're passionate about bringing you the latest jewelries and
+                timeless
+                classics.
+                Our mission is to provide<mark>high-quality</mark>, <mark>stylish jewelries</mark> that makes you feel
+                confident and
+                comfortable.
+            </p>
+
+            <p> <b>Our Story</b>
+                We started Hagest Jewelry Ltd with a simple idea: to create a clothing store that combines fashion,
+                quality,
+                and
+                affordability.
+                Our team of designers and stylists work tirelessly to curate a collection of jewelries that reflects the
+                latest trends and caters to diverse tastes and preferences.
+            </p>
+
+            <p>
+                <b>Our Values</b><br>
+                <b>Quality:</b> We believe in providing jewelries that's not only stylish but also made with
+                high-quality
+                materials and attention to detail.<br>
+                <b>Sustainability:</b> We're committed to reducing our environmental footprint and promoting sustainable
+                fashion
+                practices.<br>
+                <b>Customer Service:</b> We're dedicated to providing exceptional customer service and ensuring that
+                every
+                shopping experience with us is memorable and enjoyable.
+            </p>
+
+            <p> <b>Meet Our Team</b>
+                Our team is made up of passionate fashion enthusiasts who are dedicated to bringing you the best
+                shopping
+                experience possible.
+                From our designers to our customer service team, everyone is committed to ensuring that you find the
+                perfect
+                jewelry
+            </p>
+
+        </section>
+
+    </main>
+    <footer>
+
+    </footer>
+    <br><br>
+    <div class="indexmarquee">
+        <marquee> We believe in providing jewelries that's not only stylish but also made with high-quality materials
+            and attention to detail. Sustainability: We're committed to reducing our environmental footprint and
+            promoting sustainable fashion practices. Customer Service: We're dedicated to providing exceptional customer
+            service and ensuring that every shopping experience with us is memorable and enjoyable. Meet Our Team: Our
+            team is made up of passionate fashion enthusiasts who are dedicated to bringing you the best shopping
+            experience possible. From our designers to our customer service team, everyone is committed to ensuring that
+            you find the perfect jewelry
+        </marquee>
+    </div>
+</body>
+
+</html>
