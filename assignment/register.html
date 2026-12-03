@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-size: cover;
+        background-color: rgb(245, 245, 228);
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        background-color: white;
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+        min-height: 450px;
+        padding: 25px;
+        border-radius: 20px;
+        box-shadow: 0 8px 10px black;
+        margin: 40px auto;
+    }
+
+    input {
+        width: 100%;
+        height: 45px;
+        border-radius: 8px;
+        border: 1px solid;
+        padding: 0;
+        font-size: 16px;
+    }
+
+    form {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    button {
+        background-color: rgb(124, 124, 252);
+        width: 100%;
+        max-width: 200px;
+        height: 45px;
+        border-radius: 10px;
+        border: none;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    h4 a {
+        text-decoration: none;
+
+    }
+
+    .marquee {
+        background-color: rgb(245, 231, 209);
+    }
+
+    @media (max-width: 480px) {
+        .container {
+            width: 95%;
+            padding: 20px;
+            margin: 20px auto;
+        }
+    }
+</style>
+
+<body>
+    <h4><a href="index.html">HOME</a>&ensp; &ensp;
+        <a href="products.html">PRODUCTS</a>&ensp; &ensp;
+        <a href="products.html #about">ABOUT</a>
+    </h4>
+    <form>
+        <div class="container">
+            <label>NAME</label>
+            <br>
+            <input type="name" id="name" placeholder="eg. Bismark Nkansah Mamphey" required>
+            <br><br>
+            <br><br>
+            <label>E-mail</label>
+            <br>
+            <input type="email" id="email" placeholder="username@gmail.com" required>
+            <br><br>
+            <br><br>
+            <label>Contact</label>
+            <br>
+            <input type="text" id="number" placeholder="0200000000">
+            <br><br>
+            <br><br>
+            <label>Region</label>
+            <select>
+                <option>Eastern</option>
+                <option>Ahafo</option>
+                <option>Ashanti</option>
+                <option>Bono</option>
+                <option>Bono East</option>
+                <option>Central</option>
+                <option>Greater Accra</option>
+                <option>North East</option>
+                <option>Northern</option>
+                <option>Oti</option>
+                <option>Savannah</option>
+                <option>Upper East</option>
+                <option>Upper West</option>
+                <option>Volta</option>
+                <option>Western</option>
+                <option>Western North</option>
+            </select>
+            <br><br>
+            <br><br>
+            &ensp;
+            <button id="submit">SUBMIT</button>
+        </div>
+    </form>
+    <p>
+        Details
+    </p>
+    <p id="details">
+    </p>
+    <br><br>
+    <div class="marquee">
+        <marquee> We believe in providing jewelries that's not only stylish but also made with high-quality materials
+            and attention to detail. Sustainability: We're committed to reducing our environmental footprint and
+            promoting sustainable fashion practices. Customer Service: We're dedicated to providing exceptional customer
+            service and ensuring that every shopping experience with us is memorable and enjoyable. Meet Our Team: Our
+            team is made up of passionate fashion enthusiasts who are dedicated to bringing you the best shopping
+            experience possible. From our designers to our customer service team, everyone is committed to ensuring that
+            you find the perfect jewelry
+        </marquee>
+    </div>
+</body>
+<script>
+    const txt1 = document.getElementById("name");
+    const btn = document.getElementById("submit");
+    const output = document.getElementById("details");
+
+    function fun1() {
+        output.innerHTML = txt1.value;
+    }
+    btn.addEventListener("click", fun1);
+
+</script>
+
+</html>
